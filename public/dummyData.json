@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Amrutam Kuntal Care Hair Spa Do-it-yourself Hair Treatment",
+    "price": 649.00,
+    "quantity": "200 ml",
+    "rating": 4.5,
+    "reviews": 50,
+    "image": "/assets/spa.png"
+  },
+  {
+    "id": 2,
+    "title": "Amrutam Kuntal Care Herbal Shampoo | Healthy, Natural and Dynamic Hair",
+    "price": 500.00,
+    "quantity": "250 ml",
+    "rating": 4.3,
+    "reviews": 100,
+    "image": "/assets/shampoo.png"
+  },
+  {
+    "id": 3,
+    "title": "Amrutam Nari Sondarya Malt | Complete Care For Women's Health And Beauty",
+    "price": 550.00,
+    "quantity": "150 ml",
+    "rating": 4.8,
+    "reviews": 150,
+    "image": "/assets/malt.png"
+  },
+  {
+    "id": 4,
+    "title": "Amrutam Kuntal Care Hair Spa Do-it-yourself Hair Treatment",
+    "price": 649.00,
+    "quantity": "200 ml",
+    "rating": 4.5,
+    "reviews": 50,
+    "image": "/assets/spa.png"
+  },
+  {
+    "id": 5,
+    "title": "Amrutam Kuntal Care Herbal Shampoo | Healthy, Natural and Dynamic Hair",
+    "price": 500.00,
+    "quantity": "250 ml",
+    "rating": 4.3,
+    "reviews": 100,
+    "image": "/assets/shampoo.png"
+  },
+  {
+    "id": 6,
+    "title": "Amrutam Nari Sondarya Malt | Complete Care For Women's Health And Beauty",
+    "price": 550.00,
+    "quantity": "150 ml",
+    "rating": 4.8,
+    "reviews": 150,
+    "image": "/assets/malt.png"
+  }
+]
